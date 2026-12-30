@@ -30,6 +30,11 @@ qemu-system-x86_64 -m 4096 -bios /usr/share/ovmf/x64/OVMF.fd -cdrom out/archeron
 sudo dd if=out/archeron-*.iso of=/dev/sdX bs=4M status=progress oflag=sync
 ```
 
+## Step-by-step guides
+- **Arch host:** `docs/INSTALL_ARCH.md`
+- **Debian/Ubuntu host:** `docs/INSTALL_DEBIAN_UBUNTU.md`
+- **VM setup (UEFI + BIOS):** `docs/VM_SETUP.md`
+
 ## Custom apps
 - Super Package Installer: `python3 apps/super-package-installer/main.py`
 - Archeron Settings: `python3 apps/archeron-settings/archeron_settings.py`
