@@ -1,0 +1,96 @@
+# Core / base
+base
+base-devel
+linux
+linux-firmware
+linux-headers
+mkinitcpio
+mkinitcpio-archiso
+arch-install-scripts
+archiso
+sudo
+bash
+zsh
+git
+python
+python-pip
+rustup
+gcc
+clang
+make
+cmake
+nano
+vim
+wget
+curl
+networkmanager
+pipewire
+pipewire-pulse
+wireplumber
+bluez
+bluez-utils
+os-prober
+grub
+efibootmgr
+dosfstools
+ntfs-3g
+exfatprogs
+btrfs-progs
+xfsprogs
+e2fsprogs
+calamares
+# Desktop environments (all installed; user picks one at install)
+hyprland
+xdg-desktop-portal-hyprland
+waybar
+wofi
+dunst
+swaybg
+swaylock
+swayidle
+picom
+xfce4
+xfce4-goodies
+gnome
+gnome-extra
+plasma
+plasma-workspace
+sddm
+gdm
+lightdm
+lightdm-gtk-greeter
+# Preinstalled apps
+firefox
+kitty
+zed
+vlc
+wine
+steam
+bottles
+distrobox
+# Dev
+dart
+# Cybersecurity tools (checkbox in installer; included by default)
+aircrack-ng
+nmap
+john
+hashcat
+wireshark-qt
+# Audio/video
+pipewire-alsa
+pipewire-jack
+# Fonts
+noto-fonts
+noto-fonts-emoji
+ttf-dejavu
+ttf-liberation
+# Misc
+flatpak
+xdg-utils
+xdg-user-dirs
+polkit
+polkit-gnome
+# Custom apps deps
+python-gobject
+gtk4
+libadwaita
